@@ -27,6 +27,7 @@ https://github.com/IBM/xgboost-smote-detect-fraud
 
 # Video
 
+https://youtu.be/LZYnfrnkmwk
 
 # Overview
 
