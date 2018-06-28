@@ -1,5 +1,5 @@
 # Short Name 
-Fraud prediction using imbalanced data
+Fraud prediction using skewed data
 
 # Short Description
 This pattern takes you through end to end process of building & evaluating different predictive models and the impact of sampling techniques on the accuracy of the predictive models.
@@ -11,7 +11,7 @@ Data Science
 
 Predictive analytics uses historical data to predict future events. Typically, historical data is used to build a mathematical model that captures important trends. That predictive model is then used on current data to predict what will happen next, or to suggest actions to take for optimal outcomes. We use the same approach to draw a solution to the credit card fraud detection problem Fraudulent transactions are costly, but it is too expensive and inefficient to investigate every transaction for fraud. Even if possible, investigating innocent customers could prove to be a very poor customer experience, leading some clients to leave the business. Hence, using a predicative model we can automatically identify and prioritize likely fraudulent activity. Fraud units can then investigate only those incidents likely to require it. As compared to the other solutions present, this is an efficient, and an accurate solution devoid of human error. We aim to minimize instances where it is predicted as fraud but it is not actually fraud(False Positives) and those where it is fraud but is not predicted as one(False Negatives).
 
-We will highlight the methodology to handle imbalanced data using different sampling techniques and generate accurate predictions using different statistical algorithms.
+We will highlight the methodology to handle skewed data using different sampling techniques and generate accurate predictions using different statistical algorithms.
 
 # Authors
 
@@ -39,7 +39,7 @@ When the reader has completed this code pattern, they will understand how to:
 
 * Build predictive models using Bagging & Boosting statistical techniques.
 * Run different statistical models and evaluate the results.
-* Sample the data to create a balance between the majority & minority populations to handle imbalanced data.
+* Sample the data to create a balance between the majority & minority populations to handle skewed data.
 * Demonstrate how the sampling techniques can give a lift to the accuracy of the predictive model.
 
 # Flow
@@ -69,7 +69,7 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Blog
 
-Risk mitigation is one of the key factors in financial domain and one of the highlights of risks would be fraudulent transactions which can lead to breach of data and systems. The number of fraudulent transactions are fewer when compared with legitimate transactions which makes the data highly imbalanced. Can we predict frauds in the biased data with good accuracy? Do we need to use different sampling techniques and can they give a lift in the accuracy? The answer is Yes to both questions and we demonstrate the methodology to handle imbalanced data using different sampling techniques and generate accurate predictions with different statistical algorithms. 
+Risk mitigation is one of the key factors in financial domain and one of the highlights of risks would be fraudulent transactions which can lead to breach of data and systems. The number of fraudulent transactions are fewer when compared with legitimate transactions which makes the data highly skewed. Can we predict frauds in the biased data with good accuracy? Do we need to use different sampling techniques and can they give a lift in the accuracy? The answer is Yes to both questions and we demonstrate the methodology to handle skewed data using different sampling techniques and generate accurate predictions with different statistical algorithms. 
   
 Our aim is to enable developers with different techniques like Bagging & Boosting to draw a balance between accuracy and computation power and use under sampling & over sampling (SMOTE) techniques. 
 
