@@ -15,7 +15,7 @@ We will highlight the methodology to handle skewed data using different sampling
 
 # Authors
 
-By [Sharath Kumar RK](https://www.linkedin.com/in/sharath-kumar-52aa2562), [Manjula G Hosurmath](https://www.linkedin.com/in/manjula-g-hosurmath-0b47031) 
+By [Sharath Kumar RK](https://www.linkedin.com/in/sharath-kumar-52aa2562), [Manjula G Hosurmath](https://www.linkedin.com/in/manjula-g-hosurmath-0b47031), and [Vishal Chahal](vchahal@in.ibm.com)
 
 # Code
 
